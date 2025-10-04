@@ -1,0 +1,50 @@
+Albanian:sq:sq-al
+Arabic:ar:ar-001
+Bengali:bn:bn-bd
+Bokmal:nb:nb-no
+Bosnian:bs:bs-ba
+Bulgarian:bg:bg-bg
+Burmese:my:my-mm
+Chinese (Simplified):zh-hans:zh-cn
+Chinese (Traditional):zh-hant:zh-tw
+Croatian:hr:hr-hr
+Czech:cs:cs-cz
+Danish:da:da-dk
+Dutch:nl:nl-nl
+English:en:en-us
+English (United Kingdom):gb:en-gb
+Estonian:et:et-ee
+Filipino:fil:fil-ph
+Finnish:fi:fi-fi
+French:fr:fr-fr
+French (Canada):fr:fr-ca
+Georgian:ka:ka-ge
+German:de:de-de
+Greek:el:el-gr
+Hindi:hi:hi-in
+Hungarian:hu:hu-hu
+Indonesian:id:id-id
+Italian:it:it-it
+Japanese:ja:ja-jp
+Kazakh:kk:kk-kz
+Khmer:km:km-kh
+Korean:ko:ko-kr
+Latvian:lv:lv-lv
+Lithuanian:lt:lt-lt
+Malay:ms:ms-my
+Polish:pl:pl-pl
+Portuguese (Brazil):pt:pt-br
+Portuguese (Portugal):pt:pt-pt
+Romanian:ro:ro-ro
+Russian:ru:ru-ru
+Serbian:sr:sr-rs
+Sinhala:si:si-lk
+Slovak:sk:sk-sk
+Slovenian:sl:sl-sl
+Spanish (Spain):es:es-es
+Spanish (Mexico):es:es-mx
+Swedish:sv:sv-se
+Thai:th:th-th
+Turkish:tr:tr-tr
+Ukrainian:uk:uk-ua
+Vietnamese:vi:vi-vn
